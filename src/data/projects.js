@@ -1,0 +1,56 @@
+import bookOfBusinessVideo from "../assets/images/book-of-business/card-clip.mp4";
+import salesCompVideo from "../assets/images/sales-compensation/card-clip.mp4";
+import ninersCard from "../assets/images/49ers/card-phone.webp";
+import STEMForKidsCard from "../assets/images/stem-for-kids/hero.png";
+
+const projects = [
+  {
+    path: "book-of-business",
+    client: "Global and U.S. Surety Provider",
+    title: "Book of Business",
+    tagline:
+      "Designed a self-service bond management experience that helps insurance agencies find, track, and manage surety bonds without relying on the service center.",
+    panel: "#FFF2B8",
+    accent: "#FFD000",
+    cardImageAlt: "Book of Business web app",
+    cardVideo: bookOfBusinessVideo,
+  },
+  {
+    path: "sales-compensation",
+    comingSoon: true,
+    client: "Enterprise Telecommunications",
+    title: "AI-Assisted Compensation Planning",
+    tagline:
+      "Independently developed an AI-assisted compensation planning concept, from process discovery to a stakeholder-reviewed prototype planned for development.",
+    panel: "#e8eef6",
+    accent: "#067AB4",
+    cardImageAlt: "Compensation planning prototype: the AI agent proposes new rates in the rate table",
+    cardVideo: salesCompVideo,
+    cardFrame: "browser",
+  },
+  {
+    path: "49ers",
+    client: "San Francisco 49ers",
+    title: "Faithful to the Bay",
+    tagline:
+      "A stadium app concept built around six very different kinds of fans, both on game day and year-round.",
+    panel: "#f5ece8",
+    accent: "#AA0000",
+    cardImage: ninersCard,
+    cardImageAlt: "Faithful to the Bay app on a phone, cycling through player screens",
+    cardPhone: true,
+  },
+  {
+    path: "stem-for-kids",
+    client: "Academic Project",
+    title: "STEM For Kids",
+    tagline:
+      "A mobile app concept that personalizes STEM learning for K–12 students, from research and wireframes to high-fidelity designs.",
+    panel: "#ecebf5",
+    accent: "#251C51",
+    cardImage: STEMForKidsCard,
+    cardImageAlt: "STEM For Kids mobile app design",
+  },
+];
+
+export default projects;

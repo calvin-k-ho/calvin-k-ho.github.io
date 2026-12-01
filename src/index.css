@@ -1,0 +1,84 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Google Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4a4a4a;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Google Sans", "Helvetica Neue", Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+button,
+input {
+  font-family: "Google Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #dfe7fd;
+}
+
+.container.page-container {
+  max-width: 1188px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+a.links {
+  font-weight: 500;
+  border-bottom: 2.5px solid #f8d335;
+  transition: all 0.2s ease-in-out;
+}
+
+a.links:hover {
+  border-bottom-color: #1a1a1a;
+  background: rgba(248, 211, 53, 0.18);
+}
+
+*::selection {
+  background-color: #FFFD74;
+}
